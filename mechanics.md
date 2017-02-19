@@ -39,3 +39,9 @@ The game terminates if one of the following conditions are met:
 - No more town and no more neutral killings
 - Only neutral killings remaining
 - Only neutral benings remaining
+
+
+## Polls
+- Vote from dead players won't count
+- Multiple votes won't count
+- If equality, the game select a random choice between the highest voted
