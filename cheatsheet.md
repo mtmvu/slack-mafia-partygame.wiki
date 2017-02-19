@@ -45,6 +45,6 @@ Guard one player each night. If someone attacks a guarded player, both the attac
 
 - **Jester**: Win if lynched during the day.
 
-- **Serial Killer**: Kill a player each nights.
+- **Serial Killer**: Kill a player each night.
 
 - **Survivor**: Can use a bulletproof vest. Win if still alive at the end of the game.
