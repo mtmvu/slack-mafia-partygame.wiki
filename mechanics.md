@@ -44,4 +44,4 @@ The game terminates if one of the following conditions are met:
 ## Polls
 - Vote from dead players won't count
 - Multiple votes won't count
-- If equality, the game select a random choice between the highest voted
+- If equality, the game selects a random choice between the highest voted
