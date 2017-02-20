@@ -11,7 +11,7 @@ Guard one player each night. If someone attacks a guarded player, both the attac
 
 - **Doctor**: Protect a player each night.
 
-- **Escort**: Prevent a player to use his ability each night.
+- **Escort**: Prevent a player from using his ability each night.
 
 - **Investigator**: Check a player's criminal records each night.
 
@@ -29,7 +29,7 @@ Guard one player each night. If someone attacks a guarded player, both the attac
 
 - **Consigliere**: Check a player's criminal records each night.
 
-- **Consort**: Prevent a player to use his ability each night.
+- **Consort**: Prevent a player from using his ability each night.
 
 - **Framer**: Frame a player each night (he will appear as a criminal for the night).
 
